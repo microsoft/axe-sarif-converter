@@ -59,13 +59,11 @@ extends:
                               condition: always()
                               displayName: publish sarif results
                     steps:
-                        # This is later than the minimum version the package claims support
-                        # for because semantic-release requires a later LTS version that we
-                        # can require of our users without a breaking change
+                        # The CI and release runtime is independent of the package's minimum supported Node.js version.
                         - task: NodeTool@0
-                          displayName: use node 20.17.0
+                          displayName: use node 26.15.1
                           inputs:
-                              versionSpec: '20.17.0'
+                              versionSpec: '26.15.1'
                         - task: AzureCLI@2
                           displayName: Mint feed access token from managed identity
                           inputs:
