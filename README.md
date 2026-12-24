@@ -16,6 +16,8 @@ Use this with the [Sarif Viewer Build Tab Azure DevOps Extension](https://market
 
 ## Usage
 
+The package and CLI require Node.js 26.15.1 or later.
+
 Before using axe-sarif-converter, you will need to run an [axe](https://github.com/dequelabs/axe-core) accessibility scan to produce some axe results to convert. Typically, you would do this by using an axe integration library for your favorite browser automation tool ([@axe-core/puppeteer](https://github.com/dequelabs/axe-core-npm/tree/develop/packages/puppeteer), [@axe-core/webdriverjs](https://github.com/dequelabs/axe-core-npm/tree/develop/packages/webdriverjs), [cypress-axe](https://github.com/avanslaars/cypress-axe)).
 
 axe-sarif-converter exports a single function, named `convertAxeToSarif`. Use it like this:

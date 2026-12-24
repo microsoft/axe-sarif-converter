@@ -16,7 +16,7 @@
         "README.md"
     ],
     "engines": {
-        "node": ">= 20.17.0"
+        "node": ">= 26.15.1"
     },
     "packageManager": "yarn@3.5.0",
     "dependencies": {
